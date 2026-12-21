@@ -653,7 +653,7 @@
   /* ===== CLIENTS ===== */
   .clients{background:var(--surface-alt);}
   .client-grid{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
     border:1px solid var(--line);
   }
   .client-badge{
@@ -668,7 +668,7 @@
   }
   .client-badge:hover img{opacity:1;transform:scale(1.04);}
   .client-badge small{display:block;font-family:-apple-system,sans-serif;font-size:11px;color:var(--ink-soft);letter-spacing:0.2px;}
-  @media (max-width:900px){.client-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:900px){.client-grid{grid-template-columns:repeat(2,1fr);}.client-grid .client-badge:last-child{grid-column:1/-1;}}
 
   /* ===== CONTACT ===== */
   /* Tighter than other sections: this is where every CTA on the page points,
@@ -1078,6 +1078,7 @@
       <div class="client-badge reveal"><img src="logos/nasjet.png" alt="NasJet logo" width="196" height="116" decoding="async" loading="lazy"><small>Saudi Arabia's largest private jet co.</small></div>
       <div class="client-badge reveal"><img src="logos/jumeirah.svg" alt="Jumeirah Group logo" width="567" height="109" decoding="async" loading="lazy"><small>Largest hospitality group, UAE</small></div>
       <div class="client-badge reveal"><img src="logos/almatahin.png" alt="Al-Matahin logo" width="132" height="232" decoding="async" loading="lazy"><small>Bahrain Flour Mill</small></div>
+      <div class="client-badge reveal"><img src="logos/cmc.png" alt="Canadian Medical Center logo" width="255" height="216" decoding="async" loading="lazy"><small>Canadian Medical Center, Healthcare</small></div>
     </div>
   </div>
 </section>
