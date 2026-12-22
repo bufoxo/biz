@@ -886,6 +886,46 @@
     section{padding:96px 0;scroll-margin-top:100px;}
     .section-head{margin-bottom:56px;}
   }
+
+  /* ===== ONE SCREEN PER TAB (laptop and desktop) ===== */
+  @media (min-width:1000px) and (min-height:600px){
+    #about,#services,#approach,#clients,#contact{
+      min-height:calc(100vh - 78px);scroll-margin-top:78px;padding:24px 0;
+      display:flex;flex-direction:column;justify-content:center;
+    }
+    #about>.wrap,#services>.wrap,#approach>.wrap,#clients>.wrap,#contact>.wrap{width:100%;}
+    #services .section-head,#approach .section-head,#clients .section-head{
+      max-width:none;margin-bottom:20px;display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-items:end;
+    }
+    #services .section-head .eyebrow,#approach .section-head .eyebrow,#clients .section-head .eyebrow{grid-column:1/-1;}
+    #services .section-head h2,#approach .section-head h2,#clients .section-head h2,#contact .section-head h2{font-size:28px;line-height:1.25;margin-top:6px;}
+    #services .section-head p,#approach .section-head p,#clients .section-head p{margin:0;font-size:14.5px;}
+    .about-grid h2{font-size:28px;line-height:1.25;}
+    .about-copy{margin-top:14px!important;}
+    .about-copy p{font-size:14.5px;line-height:1.6;margin-bottom:12px;}
+    .about-copy .quote{margin:14px 0;font-size:16px;}
+    .pillar{padding:14px 0;}
+    .svc-card{padding:18px 22px;}
+    .svc-card h3{margin:6px 0;font-size:18px;}
+    .svc-card p{font-size:13.5px;line-height:1.55;}
+    .step{padding:22px 26px;}
+    .step h3{margin-bottom:8px;}
+    .step p{font-size:14.5px;margin-bottom:0;}
+    .fit-note{margin-top:18px;padding:14px 20px;}
+    .client-badge{padding:12px;min-height:0;gap:8px;}
+    .client-badge img{height:54px;}
+    #contact .section-head{max-width:none;margin-bottom:18px;}
+    #contact .section-head p{margin-top:8px;font-size:14.5px;}
+    .contact-info .office{margin-bottom:14px;}
+    .contact-info h4{margin-bottom:6px;}
+    .contact-info p{font-size:14px;margin-bottom:0;}
+    form.contact-form{padding:18px 24px;}
+    .form-row{margin-bottom:0;}
+    .form-field{margin-bottom:10px;gap:3px;}
+    .form-field input,.form-field textarea{padding:8px 12px;}
+    .form-field textarea{min-height:52px;height:52px;}
+    .form-note{margin-top:8px;}
+  }
 </style>
 </head>
 <body>
