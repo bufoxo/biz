@@ -641,6 +641,10 @@
   .result:last-child{border-right:none;}
   .result .num{font-family:Georgia,serif;font-size:36px;color:var(--accent-400);}
   .result .lbl{font-size:13px;color:var(--on-dark);margin-top:8px;letter-spacing:0.3px;}
+  .result .num{white-space:nowrap;font-size:clamp(26px,3vw,34px);}
+  .result .lbl{text-wrap:balance;}
+  h1,h2,h3,h4,.section-head p,.client-badge small{text-wrap:balance;}
+  .about-copy p,.card p{text-wrap:pretty;}
   @media (max-width:900px){
     .results .wrap{grid-template-columns:1fr 1fr;row-gap:36px;}
     .result{border-right:none;}
@@ -649,7 +653,7 @@
   /* ===== CLIENTS ===== */
   .clients{background:var(--surface-alt);}
   .client-grid{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
     border:1px solid var(--line);
   }
   .client-badge{
@@ -664,7 +668,7 @@
   }
   .client-badge:hover img{opacity:1;transform:scale(1.04);}
   .client-badge small{display:block;font-family:-apple-system,sans-serif;font-size:11px;color:var(--ink-soft);letter-spacing:0.2px;}
-  @media (max-width:900px){.client-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:900px){.client-grid{grid-template-columns:repeat(2,1fr);}.client-grid .client-badge:last-child{grid-column:1/-1;}}
 
   /* ===== CONTACT ===== */
   /* Tighter than other sections: this is where every CTA on the page points,
@@ -930,7 +934,7 @@
         <li><span class="dot"></span> Digital Solutions: analytics and technology aligned to your business goals</li>
         <li><span class="dot"></span> Outsourcing Solutions: on-site and off-site resources for smooth implementation</li>
       </ul>
-      <div class="offices"><b>Headquartered in Bahrain</b>, Hoora, Manama<br>Associate offices: UAE · KSA · USA · UK · India</div>
+      <div class="offices"><b>Headquartered in Bahrain</b>, Hoora, Manama<br>Serving Bahrain and the GCC</div>
     </div>
   </div>
 </section>
@@ -943,7 +947,7 @@
       <div class="about-copy reveal" style="margin-top:24px;">
         <p>Our business transformation philosophy revolves around your customer. We build market-leading customer experience models and tools, backed by world-class digital solutions and delivered by consultants and technology professionals with in-depth experience implementing proven best practices around the world.</p>
         <div class="quote">Our success lies in the success of our clients. Our mission is to support businesses across the Middle East to grow and compete, both regionally and globally.</div>
-        <p>Led by Managing Director Abdulrahman Al-Awadhi from our Bahrain headquarters, Biz Excel works alongside associate offices across the UAE, Saudi Arabia, the United States, the United Kingdom and India.</p>
+        <p>Led by Managing Director Abdulrahman Al-Awadhi from our Bahrain headquarters, Biz Excel serves organizations across Bahrain and the GCC.</p>
       </div>
     </div>
     <div class="pillars reveal">
@@ -1051,8 +1055,8 @@
 
 <section class="results">
   <div class="wrap">
-    <div class="result reveal"><div class="num count-up">3–4 wks</div><div class="lbl">Typical diagnostic phase duration</div></div>
-    <div class="result reveal"><div class="num count-up">6–18 mo</div><div class="lbl">Typical full implementation timeline</div></div>
+    <div class="result reveal"><div class="num count-up">3–4 weeks</div><div class="lbl">Typical diagnostic phase duration</div></div>
+    <div class="result reveal"><div class="num count-up">6–18 months</div><div class="lbl">Typical full implementation timeline</div></div>
     <div class="result reveal"><div class="num count-up">6</div><div class="lbl">Specialist consulting practice areas</div></div>
     <div class="result reveal"><div class="num count-up">3</div><div class="lbl">Delivery pillars: Consulting, Digital, Outsourcing</div></div>
   </div>
@@ -1074,6 +1078,7 @@
       <div class="client-badge reveal"><img src="logos/nasjet.png" alt="NasJet logo" width="196" height="116" decoding="async" loading="lazy"><small>Saudi Arabia's largest private jet co.</small></div>
       <div class="client-badge reveal"><img src="logos/jumeirah.svg" alt="Jumeirah Group logo" width="567" height="109" decoding="async" loading="lazy"><small>Largest hospitality group, UAE</small></div>
       <div class="client-badge reveal"><img src="logos/almatahin.png" alt="Al-Matahin logo" width="132" height="232" decoding="async" loading="lazy"><small>Bahrain Flour Mill</small></div>
+      <div class="client-badge reveal"><img src="logos/cmc.png" alt="Canadian Medical Center logo" width="255" height="216" decoding="async" loading="lazy"><small>Canadian Medical Center, Healthcare</small></div>
     </div>
   </div>
 </section>
@@ -1109,12 +1114,6 @@
           <p>M: <a href="tel:+97339240880">+973 3924 0880</a></p>
           <p>Email: <a href="mailto:awadhi.bizexcel@gmail.com">awadhi.bizexcel@gmail.com</a></p>
           <p>Web: <a href="https://www.bizexcel.biz" target="_blank" rel="noopener">www.bizexcel.biz</a></p>
-        </div>
-        <div class="assoc">
-          <h4>Associate Offices</h4>
-          <div class="assoc-list">
-            <span>UAE</span><span>KSA</span><span>USA</span><span>United Kingdom</span><span>India</span>
-          </div>
         </div>
       </div>
 
@@ -1192,7 +1191,7 @@
   // Count-up effect for stat numbers (hero stats + results strip only —
   // NOT the service-card 01–06 index numbers, which aren't statistics).
   // Parses out numeric runs and animates each toward its target while
-  // leaving separators/units ("–", "%", " wks", " mo") untouched, so a
+  // leaving separators/units ("–", "%", " weeks", " months") untouched, so a
   // range like "6–18 mo" counts both sides at once.
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const countedEls = new WeakSet();
