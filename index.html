@@ -662,10 +662,11 @@
     gap:14px;min-height:150px;min-width:0;
   }
   .client-badge img{
-    max-height:64px;max-width:150px;width:auto;height:auto;object-fit:contain;
+    height:64px;width:150px;max-width:100%;object-fit:contain;
     opacity:0.92;
     transition:transform .25s ease, opacity .25s ease;
   }
+  @media (max-width:560px){.hero-stats{display:grid!important;grid-template-columns:repeat(3,1fr);}.hero-stats div{padding-right:10px;}}
   .client-badge:hover img{opacity:1;transform:scale(1.04);}
   .client-badge small{display:block;font-family:-apple-system,sans-serif;font-size:11px;color:var(--ink-soft);letter-spacing:0.2px;}
   @media (max-width:900px){.client-grid{grid-template-columns:repeat(2,1fr);}.client-grid .client-badge:last-child{grid-column:1/-1;}}
@@ -837,6 +838,9 @@
     .whatsapp-fab .wa-ping{display:none;}
   }
 
+  /* keep footer links clear of the floating WhatsApp button */
+  body > footer{padding-bottom:96px;}
+
   /* ===== WHATSAPP FAB ===== */
   .whatsapp-fab{
     position:fixed;right:24px;bottom:24px;z-index:200;
@@ -923,8 +927,8 @@
       </div>
       <div class="hero-stats">
         <div><div class="num count-up">2–5%</div><div class="lbl">Incremental annual profit from pricing excellence engagements</div></div>
-        <div><div class="num count-up">6</div><div class="lbl">Countries with Biz Excel &amp; partner offices</div></div>
-        <div><div class="num count-up">8</div><div class="lbl">Marquee clients across banking, aviation, logistics &amp; more</div></div>
+        <div><div class="num count-up">6</div><div class="lbl">GCC countries we serve</div></div>
+        <div><div class="num count-up">9</div><div class="lbl">Marquee clients across banking, aviation, logistics &amp; more</div></div>
       </div>
     </div>
     <div class="hero-panel">
