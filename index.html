@@ -500,6 +500,12 @@
     pointer-events:none;
   }
   .hero .wrap{position:relative;z-index:1;}
+  /* client-supplied chart photo, tinted so the text stays readable */
+  .hero{
+    background:
+      linear-gradient(90deg, rgba(31,48,92,0.92) 0%, rgba(38,58,108,0.82) 45%, rgba(60,80,135,0.45) 100%),
+      url(photos/hero-chart.jpg) center / cover no-repeat;
+  }
   /* .eyebrow defaults to --accent-ink, which is tuned for cream/white. On a
      dark hero it reads at 2.7:1 — the dark sections below already override
      it for the same reason, the hero was just missing the rule. */
