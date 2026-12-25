@@ -658,6 +658,7 @@
 
   /* ===== CLIENTS ===== */
   .clients{background:var(--surface-alt);}
+  .clients .section-head{text-align:center;margin-left:auto;margin-right:auto;}
   .client-grid{
     display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
     border:1px solid var(--line);
@@ -900,10 +901,10 @@
       display:flex;flex-direction:column;justify-content:center;
     }
     #about>.wrap,#services>.wrap,#approach>.wrap,#clients>.wrap,#contact>.wrap{width:100%;}
-    #services .section-head,#approach .section-head,#clients .section-head{
+    #services .section-head,#approach .section-head{
       max-width:none;margin-bottom:20px;display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-items:end;
     }
-    #services .section-head .eyebrow,#approach .section-head .eyebrow,#clients .section-head .eyebrow{grid-column:1/-1;}
+    #services .section-head .eyebrow,#approach .section-head .eyebrow{grid-column:1/-1;}
     #services .section-head h2,#approach .section-head h2,#clients .section-head h2,#contact .section-head h2{font-size:28px;line-height:1.25;margin-top:6px;}
     #services .section-head p,#approach .section-head p,#clients .section-head p{margin:0;font-size:14.5px;}
     .about-grid h2{font-size:28px;line-height:1.25;}
@@ -918,6 +919,8 @@
     .step h3{margin-bottom:8px;}
     .step p{font-size:14.5px;margin-bottom:0;}
     .fit-note{margin-top:18px;padding:14px 20px;}
+    #clients .section-head{max-width:860px;margin-bottom:20px;}
+    #clients .section-head p{margin-top:8px;}
     .client-badge{padding:12px;min-height:0;gap:8px;}
     .client-badge img{height:54px;}
     #contact .section-head{max-width:none;margin-bottom:18px;}
@@ -931,6 +934,13 @@
     .form-field input,.form-field textarea{padding:8px 12px;}
     .form-field textarea{min-height:52px;height:52px;}
     .form-note{margin-top:8px;}
+  }
+
+  /* ===== JUSTIFIED BODY COPY (client request) ===== */
+  /* Phones stay left-aligned: narrow columns leave wide gaps when justified. */
+  @media (min-width:768px){
+    main p,main .section-head p,main .fit-note{text-align:justify;text-wrap:wrap;hyphens:auto;}
+    .clients .section-head p{text-align-last:center;}
   }
 </style>
 </head>
@@ -1128,7 +1138,7 @@
       <div class="client-badge reveal"><img src="logos/nasjet.png" alt="NasJet logo" width="196" height="116" decoding="async" loading="lazy"><small>Saudi Arabia's largest private jet co.</small></div>
       <div class="client-badge reveal"><img src="logos/jumeirah.svg" alt="Jumeirah Group logo" width="567" height="109" decoding="async" loading="lazy"><small>Largest hospitality group, UAE</small></div>
       <div class="client-badge reveal"><img src="logos/almatahin.png" alt="Al-Matahin logo" width="132" height="232" decoding="async" loading="lazy"><small>Bahrain Flour Mill</small></div>
-      <div class="client-badge reveal"><img src="logos/cmc.png" alt="Canadian Medical Center logo" width="255" height="216" decoding="async" loading="lazy"><small>Canadian Medical Center, Healthcare</small></div>
+      <div class="client-badge reveal"><img src="logos/cmc.png" alt="Canadian Medical Center logo" width="255" height="216" decoding="async" loading="lazy"></div>
     </div>
   </div>
 </section>
